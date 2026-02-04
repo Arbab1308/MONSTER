@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-monster-green: #19e619;
+  --font-family-display: "Impact", "Arial Black", sans-serif;
+}
